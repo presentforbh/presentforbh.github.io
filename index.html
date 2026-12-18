@@ -106,7 +106,7 @@ details[open] .chev{transform:rotate(180deg)}
 .sf{background:var(--gray);padding:28px 20px 32px;margin-top:20px}
 .sf h2{font-size:20px;margin-bottom:14px}
 .sf dl{margin:0}
-.sf div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.sf dl>div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
 .sf dt{font-size:13px;color:var(--blue);font-weight:600}
 .sf dd{margin:0;font-size:14px}
 .sf dd span{display:block}
@@ -128,14 +128,70 @@ details[open] .chev{transform:rotate(180deg)}
 .totop svg{width:16px;height:16px}
 .totop:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.totop{transition:none}}
+.dnav{display:none}
+@media(min-width:960px){
+body{background:var(--bg);font-size:16px}
+.app{max-width:none;box-shadow:none;padding-bottom:0}
+.bar{height:68px;padding:0 max(40px,calc(50% - 600px));gap:32px}
+.bar b{font-size:20px}
+.dnav{display:flex;gap:4px;margin-left:auto}
+.dnav a{font-size:15px;font-weight:500;color:var(--mute);padding:8px 14px;border-radius:99px}
+.dnav a:hover{color:var(--ink);background:var(--bg2)}
+.dnav a.on{color:var(--ink);font-weight:700;background:var(--bg2)}
+.bar .r{margin-left:8px}
+.pdfbtn{min-height:40px;padding:0 18px;font-size:14px}
+.tabbar{display:none}
+.totop{right:32px;bottom:32px}
+html{scroll-padding-top:88px}
+.hero{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:56px;align-items:stretch;width:min(1200px,calc(100% - 80px));margin:40px auto 56px}
+.banner{border-radius:24px;padding:48px 28px 40px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.photo{width:180px;height:224px}
+.banner h2{font-size:34px}
+.hero .pad{padding:16px 0;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-size:15px}
+h1{font-size:44px;line-height:1.2}
+.lead{font-size:17px;max-width:40em}
+.grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.grid div{padding:18px 18px}
+.grid div:nth-child(odd){border-right:0}
+.grid div+div{border-left:1px solid var(--line)}
+.grid div:nth-child(n+3){border-top:0}
+.grid dd{font-size:17px}
+.pill{font-size:13px;padding:5px 12px}
+.sec{width:min(1200px,calc(100% - 80px));margin:0 auto;padding:40px 0 24px}
+.eye{font-size:13px}
+.sh h2{font-size:32px}
+.sub{font-size:16px;max-width:46em}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;border-top:0}
+.ways div{border-top:1px solid var(--line);border-bottom:0;padding:22px 0}
+.ways h3{font-size:18px}.ways p{font-size:15px}
+.list{margin:0}
+summary{grid-template-columns:140px minmax(0,1fr) 24px;gap:24px;padding:22px 8px}
+.when{font-size:16px}.when small{font-size:13px}
+.ttl{font-size:19px}.meta{font-size:14px}.res{font-size:14px}
+.logo{width:44px;height:44px}.logo img{width:34px}
+.body{padding:0 32px 28px 172px;max-width:1080px}
+.body ul,.body p{font-size:15px}
+.tools{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-bottom:32px}
+.tools div{padding:22px}
+.tools h3{font-size:17px}.tools p{font-size:14px}
+.sf{margin-top:40px;padding:48px 0 56px}
+.sf .in{width:min(1200px,calc(100% - 80px));margin:0 auto}
+.sf h2{font-size:28px}
+.sf dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+.sf dl>div{grid-template-columns:72px minmax(0,1fr);padding:16px 0}
+.sf dd{font-size:15px}
+.copy{margin-top:32px}
+}
 </style>
 </head>
 <body>
 <div class="app" id="top">
 <header class="top">
-<div class="bar"><b>윤병훈</b><div class="r"><button class="pdfbtn" type="button" data-pdf hidden aria-label="PDF로 저장"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>PDF</button></div></div>
+<div class="bar"><b>윤병훈</b><nav class="dnav" aria-label="섹션 이동"><a href="#top" data-s="top">프로필</a><a href="#career" data-s="career">경력</a><a href="#cases" data-s="cases">업무 사례</a><a href="#tools" data-s="tools">도구</a><a href="#info" data-s="info">기본 정보</a></nav><div class="r"><button class="pdfbtn" type="button" data-pdf hidden aria-label="PDF로 저장"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>PDF</button></div></div>
 </header>
 
+<div class="hero">
 <section class="banner" aria-label="프로필">
 <div class="photo" id="photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c1.2-4 4.3-6 8-6s6.8 2 8 6"/></svg><span>프로필 사진 자리</span></div>
 <h2>Yoon Byoung Hun</h2>
@@ -154,6 +210,7 @@ details[open] .chev{transform:rotate(180deg)}
 </dl>
 <div class="pills"><span class="pill">인사·노무 행정</span><span class="pill">채용 운영</span><span class="pill">정부과제 행정</span><span class="pill">업무 자동화</span></div>
 </section>
+</div>
 
 <section class="sec" id="way">
 <p class="eye">Approach</p>
@@ -184,7 +241,7 @@ details[open] .chev{transform:rotate(180deg)}
 <div class="tools" id="toollist"></div>
 </section>
 
-<footer class="sf" id="info">
+<footer class="sf" id="info"><div class="in">
 <p class="eye">Info</p>
 <h2>기본 정보</h2>
 <dl>
@@ -193,7 +250,7 @@ details[open] .chev{transform:rotate(180deg)}
 <div><dt>병역</dt><dd>육군 병장 만기 제대 (2013.11–2015.08)</dd></div>
 </dl>
 <p class="copy"><b>© 2026 윤병훈. All rights reserved.</b><br>이 포트폴리오의 내용과 구성에 대한 저작권은 윤병훈에게 있으며,<br>허락 없이 복제하거나 배포할 수 없습니다.</p>
-</footer>
+</div></footer>
 </div>
 
 <button class="totop" id="totop" type="button" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14l6-6 6 6"/></svg>TOP</button>
@@ -272,7 +329,7 @@ document.querySelectorAll('[data-all]').forEach(b=>b.addEventListener('click',()
 const ds=[...document.querySelectorAll('#'+b.dataset.all+' details')];const open=!ds.every(d=>d.open);
 ds.forEach(d=>d.open=open);b.textContent=open?'모두 접기':'모두 펼치기';}));
 
-const tabs=[...document.querySelectorAll('.tabbar a')];
+const tabs=[...document.querySelectorAll('.tabbar a,.dnav a')];
 const setOn=id=>tabs.forEach(a=>a.classList.toggle('on',a.dataset.s===id));
 setOn('top');
 const secIo=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)setOn(e.target.id==='way'?'top':e.target.id)})},{rootMargin:'-45% 0px -50% 0px'});
@@ -298,7 +355,7 @@ async function makePdf(){
     if(!window.jspdf)await load('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js');
     await document.fonts?.ready;
     box=document.createElement('div');
-    box.style.cssText='position:absolute;left:-12000px;top:0;width:760px;background:#fff';
+    box.style.cssText='position:absolute;left:-12000px;top:0;width:'+(innerWidth>=960?1100:760)+'px;background:#fff';
     const app=document.querySelector('.app').cloneNode(true);
     app.removeAttribute('id');app.style.cssText='max-width:none;min-height:0;padding-bottom:0;box-shadow:none';
     app.querySelectorAll('.top,.dl,[data-all]').forEach(e=>e.remove());

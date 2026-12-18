@@ -76,6 +76,7 @@ details[open] .chev{transform:rotate(180deg)}
 .co{display:flex;gap:10px;align-items:center}
 .logo{width:36px;height:36px;flex:none;border-radius:9px;border:1px solid var(--line);background:#fff;display:grid;place-items:center;overflow:hidden}
 .logo img{width:28px;height:auto;display:block}
+.logo.wide{width:70px}.logo.wide img{width:58px}
 .ttl{font-size:16px;font-weight:700;color:var(--ink);line-height:1.35}
 .meta{font-size:13px;color:var(--mute)}
 .res{font-size:13px;color:var(--blue);font-weight:600;margin-top:4px}
@@ -169,7 +170,7 @@ h1{font-size:44px;line-height:1.2}
 summary{grid-template-columns:140px minmax(0,1fr) 24px;gap:24px;padding:22px 8px}
 .when{font-size:16px}.when small{font-size:13px}
 .ttl{font-size:19px}.meta{font-size:14px}.res{font-size:14px}
-.logo{width:44px;height:44px}.logo img{width:34px}
+.logo{width:44px;height:44px}.logo img{width:34px}.logo.wide{width:88px}.logo.wide img{width:72px}
 .body{padding:0 32px 28px 172px;max-width:1080px}
 .body ul,.body p{font-size:15px}
 .tools{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-bottom:32px}
@@ -265,7 +266,7 @@ summary{grid-template-columns:140px minmax(0,1fr) 24px;gap:24px;padding:22px 8px
 <script>
 {
 const jobs=[
-{co:"윤회",logo:"logos/careid.svg",role:"경영지원팀 매니저 · 계약직",s:[2026,6],e:[2026,12],now:1,note:"순환경제·DPP SaaS 스타트업, 임직원 10여 명",did:["인사: 근태·휴가(Flex) 관리, 채용 공고·JD·면접 운영, 입퇴사 4대보험과 퇴직 처리","정부지원사업: ODA 1건·R&D 2건 사업비 집행과 IRIS 증빙, 인건비 지원제도 제안·사업신청 승인","재무: 법인카드·지출결의 관리, 세금계산서 발행, 분기 결산 자료, 대출연장 서류","총무: 사무실 2곳 운영, 법인 지점 등기·인증서 갱신, 약 90명+ 국제 세미나 운영"],tags:["인사","총무","재무","정부지원사업","채용 자동화"]},
+{co:"윤회",logo:"logos/careid.svg",wide:1,role:"경영지원팀 매니저 · 계약직",s:[2026,6],e:[2026,12],now:1,note:"순환경제·DPP SaaS 스타트업, 임직원 10여 명",did:["인사: 근태·휴가(Flex) 관리, 채용 공고·JD·면접 운영, 입퇴사 4대보험과 퇴직 처리","정부지원사업: ODA 1건·R&D 2건 사업비 집행과 IRIS 증빙, 인건비 지원제도 제안·사업신청 승인","재무: 법인카드·지출결의 관리, 세금계산서 발행, 분기 결산 자료, 대출연장 서류","총무: 사무실 2곳 운영, 법인 지점 등기·인증서 갱신, 약 90명+ 국제 세미나 운영"],tags:["인사","총무","재무","정부지원사업","채용 자동화"]},
 {co:"큐리어스",logo:"logos/qrius.png",role:"경영지원팀 팀원",s:[2025,12],e:[2026,3],note:"글로벌 메디컬 컨시어지 운영 지원",did:["인사: 채용 지원, 인사기록 DB 관리, 신입사원 온보딩, 근태·휴가와 조직도 관리","메디컬 컨시어지: 호텔 체인 B2B 제휴·법인 특가 관리, 외국인 환자 숙박·체류 지원","비용: 월말 정기 지출, 구매 전표, 호텔 매입 대금 정산과 월간 집행 리포트","총무·복지: 소모품 구매와 재고, 그룹웨어 어드민, 중식·생일 복지와 만족도 조사"],tags:["인사","총무","비용 정산","호텔 제휴"]},
 {co:"LG전자",logo:"logos/lg.svg",role:"MS사업본부 인사팀 사원 · 계약직",s:[2023,6],e:[2025,6],note:"사무직 5,000명 규모 사업본부",did:["사무직 5,000명 연차 사용률·근태 관리, 초과근무 위험자 관리로 초과수당 제한","파견사원 채용 TO 협의, 서류·면접 진행과 면접관 참여, 온보딩 매뉴얼·Caring Program 운영","Junior Board 연간 프로그램과 2박 3일 워크숍, 본부장 소통 행사 촬영 직접 운용","부서 월별 경비 실적 보고와 예산 집행, 조직개편에 따른 사무실 이전·레이아웃 변경"],tags:["근태·연차","채용·온보딩","조직문화","예산","근무환경"]},
 {co:"마루에이치알",logo:"logos/maru.png",role:"인사관리팀 주임",s:[2018,10],e:[2022,7],note:"아웃소싱·근로자파견 기업",did:["본사·파견직 입퇴사자 4대보험과 신원보증보험 가입·해지, 근태·연차 관리","보수총액 신고·정산, 장애인고용부담금 신고, 법정의무교육과 건강검진 대상자 관리","고용유지·창출·안정 지원금과 데이터 바우처 신청·관리, 나라장터 입찰 검색·투찰","사내 자산·비품 관리 체계 도입, CEO·임원 지원, 사내 행사와 휴양소 운영"],tags:["4대보험","근태","자산·비품","정부지원사업","나라장터 입찰"]}
@@ -310,7 +311,7 @@ const chev='<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentCol
 const p2=n=>String(n).padStart(2,'0');
 document.getElementById('joblist').innerHTML=jobs.map((j,i)=>`<details><summary>
 <div class="when">${j.s[0]}.${p2(j.s[1])}<small>– ${j.now?'현재':j.e[0]+'.'+p2(j.e[1])}</small></div>
-<div><div class="co"><span class="logo"><img src="${j.logo}" alt="${j.co} 로고"></span><div><div class="ttl">${j.co} ${j.now?'<span class="pill">재직 중</span>':''}</div><div class="meta">${j.role}</div></div></div></div>${chev}</summary>
+<div><div class="co"><span class="logo${j.wide?' wide':''}"><img src="${j.logo}" alt="${j.co} 로고"></span><div><div class="ttl">${j.co} ${j.now?'<span class="pill">재직 중</span>':''}</div><div class="meta">${j.role}</div></div></div></div>${chev}</summary>
 <div class="body"><p class="meta">${j.note}</p><ul>${j.did.map(d=>`<li>${d}</li>`).join('')}</ul><div class="tags">${j.tags.map(t=>`<span>${t}</span>`).join('')}</div></div></details>`).join('');
 
 const ym=w=>{const[a,b='']=w.split(' – ');const y=a.slice(0,4);return[+a.replace('.',''),/현재/.test(b)?999999:+(b.length<=2?y+b:b.replace('.',''))]};
